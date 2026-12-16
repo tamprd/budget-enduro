@@ -215,7 +215,7 @@ function eventCard(ev){
         (ev.price ? ('<p class="ev-fb-price"><b>' + ev.price + '</b> per team</p>') : '') +
         '<div class="ev-fb-actions">' +
           '<a class="ev-fb-btn ghost" href="rules">Event info ' + ARROW + '</a>' +
-          (open ? ('<a class="ev-fb-btn go" href="enter#' + ev.uuid + '">Enter now ' + ARROW + '</a>') : scheduled ? ('<span class="ev-fb-btn soon">Entries open ' + opensWhen + '</span>') : soon ? ('<span class="ev-fb-btn soon">Coming soon</span>') : '') +
+          (open ? ('<a class="ev-fb-btn go" href="enter#' + ev.uuid + '">Enter now ' + ARROW + '</a>') : scheduled ? ('<span class="ev-fb-btn soon">Entries open ' + opensWhen + '</span>') : soon ? ('') : '') +
         '</div>' +
       '</div>' +
     '</article>';

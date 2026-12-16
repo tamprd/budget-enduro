@@ -428,3 +428,13 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
 .venue dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:14px 0 0;font-size:14px}
 .venue dt{color:var(--be-grey)}
 .venue dd{margin:0;font-weight:600;text-align:right}
+
+
+/* --- Larger, poster-filling event cards (readability fix) --- */
+.ev-fallback{padding:7cqw 7cqw}
+.ev-fb-venue{font-size:18cqw;line-height:.95}
+.ev-fb-name{font-size:13cqw}
+.ev-fb-status{font-size:9cqw;padding:2.6cqw 5cqw;margin-top:5cqw}
+.ev-fb-actions{gap:3cqw;margin-top:6cqw}
+.ev-fb-btn{font-size:8cqw;padding:2.6cqw 4.5cqw}
+.ev-fb-map{width:118cqw;height:95cqw;right:-10cqw;bottom:4cqw;opacity:.5}
