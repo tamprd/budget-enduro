@@ -10,15 +10,24 @@
 var ARGUS_ORIGIN = 'https://www.argusiq.io'; // -> https://enter.budgetenduro.com.au once the CNAME is live
 
 var ALL_EVENTS = [
-  { uuid:'f7473fb2-80a2-4a79-8d70-fbb3c2abf7ee', type:'enduro',
-    date:'2026-09-13T09:00:00+10:00', venueSlug:'calder-park',
-    name:'Raceworks Budget Enduro', price:'$1,021', status:'open' },
-  { uuid:'590b3526-79c1-446f-ac7f-5ffa0b828522', type:'enduro',
-    date:'2026-11-08T09:00:00+11:00', venueSlug:'calder-park',
-    name:'Raceworks Budget Enduro', price:'$1,021', status:'open' },
-  { uuid:'e6fd8775-ef34-4bdb-9cb6-6ec61cd6e209', type:'enduro',
-    date:'2026-12-12T09:00:00+10:30', venueSlug:'mallala',
-    name:'State of Origin 1', price:'$1,021', status:'open' },
+  { type:'enduro', date:'2027-01-24T09:00:00+11:00', venueSlug:'calder-park',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-03-13T09:00:00+10:30', venueSlug:'mallala',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-04-18T09:00:00+10:00', venueSlug:'calder-park',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-06-05T09:00:00+09:30', venueSlug:'mallala',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-07-04T09:00:00+10:00', venueSlug:'calder-park',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-08-14T09:00:00+09:30', venueSlug:'mallala',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-09-05T09:00:00+10:00', venueSlug:'calder-park',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-10-10T09:00:00+10:30', venueSlug:'mallala',
+    name:'Budget Enduro', price:'', status:'soon' },
+  { type:'enduro', date:'2027-11-14T09:00:00+11:00', venueSlug:'calder-park',
+    name:'State of Origin', price:'', status:'soon' },
 
   /* Track Days live in ArgusIQ too. They never render here. */
   { uuid:'8574ed4d-4cc9-4069-8a6e-b0088698d045', type:'trackday',
@@ -32,7 +41,7 @@ var ALL_EVENTS = [
 /* ---- Live events from the ArgusIQ club API, with the array above as a
    fallback seed. Stale-while-revalidate: render from cache (or seed) now,
    refresh the cache in the background for the next page load. ---- */
-var BE_CACHE_KEY = 'be_events_v1';
+var BE_CACHE_KEY = 'be_events_v2';
 function beCached(){
   try { var s = localStorage.getItem(BE_CACHE_KEY); var d = s ? JSON.parse(s) : null;
     return (d && d.length) ? d : null; } catch (e) { return null; }
@@ -170,6 +179,7 @@ function eventCard(ev){
   var p = localDate(ev);
   var open = ev.status === 'open';
   var scheduled = ev.status === 'scheduled';
+  var soon = ev.status === 'soon';
   var opensWhen = (scheduled && ev.entries_open_at) ? fmtOpenDate(ev.entries_open_at) : '';
   var when = fmtDate(ev);
 
@@ -200,12 +210,12 @@ function eventCard(ev){
         '<p class="ev-fb-venue">' + venueName +
           (stateText ? '<span class="ev-fb-state">' + stateText + '</span>' : '') + '</p>' +
         '<p class="ev-fb-name">' + ev.name + '</p>' +
-        '<span class="ev-fb-status' + (open ? '' : scheduled ? ' soon' : ' closed') + '">' +
-          (open ? 'Entries open' : scheduled ? ('Entries open ' + opensWhen) : 'Entries closed') + '</span>' +
-        '<p class="ev-fb-price"><b>' + ev.price + '</b> per team</p>' +
+        '<span class="ev-fb-status' + (open ? '' : (scheduled || soon) ? ' soon' : ' closed') + '">' +
+          (open ? 'Entries open' : soon ? 'Coming soon' : scheduled ? ('Entries open ' + opensWhen) : 'Entries closed') + '</span>' +
+        (ev.price ? ('<p class="ev-fb-price"><b>' + ev.price + '</b> per team</p>') : '') +
         '<div class="ev-fb-actions">' +
           '<a class="ev-fb-btn ghost" href="rules">Event info ' + ARROW + '</a>' +
-          (open ? ('<a class="ev-fb-btn go" href="enter#' + ev.uuid + '">Enter now ' + ARROW + '</a>') : scheduled ? ('<span class="ev-fb-btn soon">Entries open ' + opensWhen + '</span>') : '') +
+          (open ? ('<a class="ev-fb-btn go" href="enter#' + ev.uuid + '">Enter now ' + ARROW + '</a>') : scheduled ? ('<span class="ev-fb-btn soon">Entries open ' + opensWhen + '</span>') : soon ? ('<span class="ev-fb-btn soon">Coming soon</span>') : '') +
         '</div>' +
       '</div>' +
     '</article>';
