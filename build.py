@@ -254,7 +254,7 @@ FEATURES = '''    <div class="features">
       <div class="feature">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 13l2-5.5A2 2 0 017 6h10a2 2 0 011.9 1.5L21 13v5h-3v-2H6v2H3v-5z"/><circle cx="7.5" cy="15.5" r="1.2"/><circle cx="16.5" cy="15.5" r="1.2"/></svg>
         <h3>Affordable</h3>
-        <p>Built around a car worth roughly $4,000 and an entry from $1,000 for the whole team.
+        <p>Built around a car worth roughly $4,000 and an entry from $1,200 for the whole team.
           Split it six ways and it&rsquo;s cheaper than a weekend away.</p>
       </div>
       <div class="feature">
@@ -284,7 +284,7 @@ STEPS_HTML = '''    <div class="steps hiw-steps">
         <h3>Meet the safety requirements</h3><p>Simple rules to keep everyone safe. Helmet, cotton, boots and a sound car.</p></div>
       <div class="step"><div class="step-n">4</div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1"/><path d="M2 20h20"/></svg>
-        <h3>Enter online</h3><p>Easy entry process. Entry from $1,000 for the whole team.</p></div>
+        <h3>Enter online</h3><p>Easy entry process. Entry from $1,200 for the whole team.</p></div>
       <div class="step"><div class="step-n">5</div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3v18"/><path d="M5 4h14v9H5z"/></svg>
         <h3>Go racing</h3><p>Real racing. Real fun. Six hours of track time in one day.</p></div>
@@ -292,7 +292,7 @@ STEPS_HTML = '''    <div class="steps hiw-steps">
 '''
 
 HIW_ART = '''    <img class="hiw-art" src="/assets/how-it-works.jpg" width="1672" height="596"
-      alt="From road car to race grid in five steps. One, find a car &mdash; cheap, reliable and legal. Two, build your team &mdash; grab your mates and get organised. Three, meet the safety requirements &mdash; simple rules to keep everyone safe. Four, enter online &mdash; easy entry process, $1,000 to enter. Five, go racing &mdash; real racing, real fun.">
+      alt="From road car to race grid in five steps. One, find a car &mdash; cheap, reliable and legal. Two, build your team &mdash; grab your mates and get organised. Three, meet the safety requirements &mdash; simple rules to keep everyone safe. Four, enter online &mdash; easy entry process, $1,200 to enter. Five, go racing &mdash; real racing, real fun.">
 '''
 
 
@@ -316,7 +316,7 @@ def build():
         <a class="btn btn-ghost" href="how-it-works">How it works {ARROW}</a>
       </div>
       <div class="hero-badge">
-        <b>Entry from $1,000</b>
+        <b>Entry from $1,200</b>
         <span>The ultimate budget challenge</span>
       </div>
     </div>
@@ -369,7 +369,7 @@ def build():
   <div class="container">
     <div class="sec-head"><div><h2>Why Budget Enduro</h2><div class="red-rule"></div></div></div>
     <div class="stats">
-      <div class="stat"><b>From $1,000</b><span>Entry for the whole team</span></div>
+      <div class="stat"><b>From $1,200</b><span>Entry for the whole team</span></div>
       <div class="stat"><b>3&ndash;6 drivers</b><span>Share the car, share the cost</span></div>
       <div class="stat"><b>6 &times; 1 hour</b><span>Serious track time</span></div>
       <div class="stat"><b>~$4,000</b><span>Low-budget cars, high-budget fun</span></div>
@@ -953,8 +953,8 @@ FAQ_BODY = '''<section class="section section-white">
           require for that round. The minimum age is fourteen on the day, and every driver must attend
           the compulsory briefing.</div></details>
       <details><summary>How much does it cost?</summary>
-        <div class="answer">Entry starts from $1,000 for the whole team. Current rounds are $1,021,
-          which works out around $170 each across six drivers. The exact fee is shown on each event
+        <div class="answer">Entry starts from $1,200 for the whole team. Current rounds are $1,200,
+          which works out around $200 each across six drivers. The exact fee is shown on each event
           when you go to <a href="enter">enter</a>.</div></details>
       <details><summary>Can beginners enter?</summary>
         <div class="answer">Yes &mdash; that&rsquo;s the whole point. Minimum lap times keep the pace
