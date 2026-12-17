@@ -380,15 +380,14 @@ def build():
 </section>
 
 <section class="section-sponsors">
-  <img src="/assets/sponsors.jpg" width="2172" height="391"
-       alt="Major sponsors: Raceworks &mdash; passion for performance, and Protex.">
-  <div class="container">
-    <div class="partner-slots">
-      <div class="partner-slot">Supporting partner</div>
-      <div class="partner-slot">Supporting partner</div>
-      <div class="partner-slot">Supporting partner</div>
-      <div class="partner-slot">Your business here<br>race@budgetenduro.com.au</div>
-    </div>
+  <div class="container spons-wrap">
+    <p class="spons-tier">Major sponsor</p>
+    <a class="spons-major" href="https://faultmate.app" target="_blank" rel="noopener">
+      <img src="/assets/faultmate.png" width="1200" height="264" alt="FaultMate &mdash; diagnostics, repairs, solutions">
+    </a>
+    <p class="spons-tier spons-tier-2">Supporting partners</p>
+    <img class="spons-support" src="/assets/partners.jpg" alt="Raceworks &mdash; passion for performance, and Protex">
+    <p class="spons-pitch">Want your business on the grid? <a href="mailto:race@budgetenduro.com.au">race@budgetenduro.com.au</a></p>
   </div>
 </section>
 ''')
