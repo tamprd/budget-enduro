@@ -429,8 +429,9 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
 .venue dt{color:var(--be-grey)}
 .venue dd{margin:0;font-weight:600;text-align:right}
 
-/* --- Fixed-size event cards (container-query sizing was unreliable) --- */
-.ev-fallback{aspect-ratio:16/10;padding:22px;align-items:center;gap:16px}
+/* --- Event cards + circuit maps (readability + consistent map sizing) --- */
+.grid-events{grid-template-columns:repeat(auto-fill,minmax(330px,420px));justify-content:center}
+.ev-fallback{aspect-ratio:auto;min-height:250px;padding:24px 22px;align-items:center;gap:18px}
 .ev-fallback::before,.ev-fallback::after{width:42px;height:42px}
 .ev-fb-date{padding-right:16px}
 .ev-fb-date .d{font-size:50px}
@@ -443,4 +444,10 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ev-fb-status{font-size:14px;padding:5px 11px;margin-top:11px}
 .ev-fb-actions{gap:9px;margin-top:13px}
 .ev-fb-btn{font-size:13px;padding:7px 14px;min-width:0;gap:6px}
-.ev-fb-map{width:200px;height:160px;right:-14px;bottom:6px;opacity:.5}
+.ev-fb-map{display:flex;align-items:center;justify-content:center;width:200px;height:160px;right:-14px;bottom:6px;opacity:.5}
+.ev-fb-map svg{width:auto;height:auto;max-width:100%;max-height:100%}
+.ev-fb-map[data-map*="mallala"] svg{transform:scale(.8)}
+.venue-map{overflow:hidden}
+.venue-map .map-slot{display:flex;align-items:center;justify-content:center;min-height:0}
+.venue-map svg{width:auto;height:auto;max-width:100%;max-height:100%}
+.venue-map .map-slot[data-map*="mallala"] svg{transform:scale(.78)}
