@@ -291,7 +291,7 @@ STEPS_HTML = '''    <div class="steps hiw-steps">
     </div>
 '''
 
-HIW_ART = '''    <img class="hiw-art" src="/assets/how-it-works.jpg" width="1672" height="596"
+HIW_ART = '''    <img class="hiw-art" src="/assets/how-it-works-2027.jpg" width="1672" height="596"
       alt="From road car to race grid in five steps. One, find a car &mdash; cheap, reliable and legal. Two, build your team &mdash; grab your mates and get organised. Three, meet the safety requirements &mdash; simple rules to keep everyone safe. Four, enter online &mdash; easy entry process, $1,200 to enter. Five, go racing &mdash; real racing, real fun.">
 '''
 
